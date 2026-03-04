@@ -1,0 +1,11 @@
+var somaFunc = require("./func/soma")
+var subFunc = require("./func/sub")
+var multiFunc = require("./func/multi")
+var divFunc = require("./func/div")
+var restDiv = require("./func/rest_div")
+
+console.log(`Soma: ${somaFunc(5, 3)}`)
+console.log(`Subtração: ${subFunc(4, 2)}`)
+console.log(`Multiplicação: ${multiFunc(4, 2)}`)
+console.log(`Divisão: ${divFunc(4, 2)}`)
+console.log(`Resto da divisão: ${restDiv(5, 2)}`) 
